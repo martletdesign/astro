@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50.799999mm"
+   height="50.799999mm"
+   viewBox="0 0 50.799999 50.799999"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="riave-badge.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.23053634"
+     inkscape:cx="305.80862"
+     inkscape:cy="550.88928"
+     inkscape:window-width="1280"
+     inkscape:window-height="775"
+     inkscape:window-x="0"
+     inkscape:window-y="29"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <g
+     id="Pale_Wavy_(4)"
+     stroke-opacity="1"
+     stroke="none"
+     fill="none"
+     fill-opacity="1"
+     stroke-dasharray="none"
+     transform="matrix(0.02601423,0,0,0.02601423,11.698037,-13.527707)"
+     inkscape:label="Riave Icon">
+    <title
+       id="title1">Pale Wavy (4)</title>
+    <rect
+       style="fill:#044114;fill-opacity:1;stroke:#032b0d;stroke-width:13.0185;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect1-5"
+       width="1939.7589"
+       height="1939.7589"
+       x="-443.16913"
+       y="526.52106"
+       inkscape:label="Field" />
+    <g
+       id="g2"
+       inkscape:label="Pale Wavy">
+      <path
+         d="m 876.21972,2466.28 c -28.5945,-69.3462 -72.4172,-109.8292 -72.4172,-233.5638 0,-183.6509 96.6165,-184.1126 96.6165,-367.629 h -0.077 c 0,-183.4337 -96.5389,-183.6848 -96.5389,-367.3357 0,-183.6509 96.6165,-184.1129 96.6165,-367.6291 h -0.078 c 0,-183.43366 -96.5389,-183.6854 -96.5389,-367.33602 0,-125.22313 44.9196,-165.27702 73.5013,-236.26532 H 226.73389 c -28.62109,71.12813 -73.73277,110.70118 -73.73277,236.26532 0,183.90236 96.7682,183.8839 96.7682,367.33602 0,184.2817 -96.7682,183.7265 -96.7682,367.6291 0,183.902 96.7682,183.8839 96.7682,367.3357 0,184.282 -96.7682,183.7271 -96.7682,367.629 0,123.8768 43.90728,164.3021 72.56999,233.5638 z"
+         fill="#e1e1e1"
+         id="path5"
+         style="fill:#ffc800;fill-opacity:1;stroke:none;stroke-width:1.36694;stroke-dasharray:none;stroke-opacity:1;paint-order:normal"
+         sodipodi:nodetypes="csccsccsccssssscc"
+         inkscape:label="Field" />
+      <path
+         d="m 794.85392,2466.28 c -28.5944,-69.3462 -72.4172,-109.8292 -72.4172,-233.5638 0,-183.6509 96.6165,-184.1126 96.6165,-367.629 h -0.077 c 0,-183.4337 -96.5389,-183.6848 -96.5389,-367.3357 0,-183.6509 96.6165,-184.1129 96.6165,-367.6292 h -0.077 c 0,-183.43357 -96.539,-183.68531 -96.539,-367.33594 0,-125.22311 44.9196,-165.27701 73.5013,-236.2653 H 308.0996 c -28.62109,71.12812 -73.73277,110.70119 -73.73277,236.2653 0,183.90237 96.7682,183.88391 96.7682,367.33594 0,184.2817 -96.7682,183.7266 -96.7682,367.6292 0,183.902 96.7682,183.8839 96.7682,367.3357 0,184.282 -96.7682,183.7271 -96.7682,367.629 0,123.8768 43.90728,164.3021 72.56999,233.5638 z"
+         fill="#e1e1e1"
+         id="path18"
+         style="fill:#041441;fill-opacity:1;stroke:none;stroke-width:1.36694;stroke-dasharray:none;stroke-opacity:1"
+         sodipodi:nodetypes="csccsccsccssssscc"
+         inkscape:label="Fimbriation" />
+    </g>
+    <rect
+       style="fill:none;fill-opacity:1;stroke:#032b0d;stroke-width:13.0185;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:fill markers stroke"
+       id="rect2"
+       width="1939.7589"
+       height="1939.7589"
+       x="-443.16913"
+       y="526.52106"
+       inkscape:label="Outline" />
+  </g>
+</svg>

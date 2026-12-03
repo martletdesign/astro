@@ -73,7 +73,7 @@ try {
   assert.ok(article.indexOf('martlet-reading-layout__body') < article.indexOf('martlet-sidebar__aside'));
   assert.match(article,/martlet-site-footer--grouped/);
   assert.equal((article.match(/class="martlet-site-footer__group"/g)||[]).length,3);
-  assert.ok(article.includes('Martlet Astro') && article.includes('A website of James Howard'),'Identity slot reaches the grouped footer');
+  assert.ok(article.includes('astro.martletdesign.dev') && article.includes('Conceived in flight') && article.includes('https://riave.com/'),'Identity slot reaches the grouped footer');
   assert.ok(article.includes('Copyright © 2026 James P. Howard, II'),'Base slot reaches the grouped footer');
   const guide=await readFile(join(site,'dist/documentation/index.html'),'utf8');
   assert.ok(guide.indexOf('martlet-sidebar__aside')<guide.indexOf('martlet-sidebar__main'));
